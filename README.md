@@ -11,7 +11,7 @@ Desenvolvedor focado em backend, automações, bots e criação de sistemas.
 ## Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,nodejs,python" />
+  <img src="https://skillicons.dev/icons?i=go,nodejs,python,typescript,javascript,nextjs,react,tailwind,html,css,postgresql,docker,linux,git,github,vscode,bash" />
 </p>
 
 ---
