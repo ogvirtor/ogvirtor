@@ -1,84 +1,35 @@
 # João Victor
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ogvirtor&label=Profile%20Views&color=00ff88&style=flat" />
-</p>
+**Backend Developer · Software Engineer**
 
-Desenvolvedor focado em backend, automações, bots e criação de sistemas.
+Building products, not just projects.
 
 ---
 
-## Tecnologias
+### Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,nodejs,python,typescript,javascript,nextjs,react,tailwind,html,css,postgresql,docker,linux,git,github,vscode,bash" />
-</p>
+<img src="https://skillicons.dev/icons?i=go,nodejs,python,typescript,javascript,nextjs,react,tailwind,html,css,postgresql,mongodb,docker,linux,git,github,vscode,bash" />
 
----
+### About
 
-## Backend
+- Backend development and API design
+- Automation and bot development
+- Database architecture and integrations
+- Infrastructure, Linux and Docker
+- Building independent software products
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb" />
-</p>
+### Tools & Infrastructure
 
-Experiência e estudos:
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,cloudflare,vercel,vscode" />
 
-- Desenvolvimento de APIs
-- Criação de bots para Discord
-- Automação de tarefas
-- Sistemas backend
-- Integração com APIs externas
-- Banco de dados
-- Desenvolvimento de ferramentas próprias
-- Sistemas utilizando inteligência artificial
+### Projects
 
----
+Developing software, automation systems, APIs and digital products.
 
-## Infraestrutura & Ferramentas
+### Connect
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,cloudflare" />
-</p>
-
-Conhecimentos:
-
-- Linux
-- Servidores VPS
-- Hospedagem de aplicações
-- Docker
-- Deploy de projetos
-- Configuração de ambientes
-- Controle de versão com Git
+<a href="mailto:ogvirtuu@email.com">Email</a> · <a href="https://github.com/ogvirtor">GitHub</a> · <a href="https://joaovictordev.vercel.app/">Portfolio</a>
 
 ---
 
-## Projetos
-
-Projetos envolvendo:
-
-- Bots e automações
-- APIs e serviços backend
-- Ferramentas próprias
-- Sistemas para comunidades
-- Infraestrutura e servidores
-
----
-
-## Contato
-
-<p align="left">
-
-<a href="mailto:ogvirtuu@email.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="48" />
-</a>
-
-<a href="https://github.com/ogvirtor">
-  <img src="https://skillicons.dev/icons?i=github" height="48" />
-</a>
-
-<a href="https://joaovictordev.vercel.app/">
-  <img src="https://skillicons.dev/icons?i=vercel" height="48" />
-</a>
-
-</p>
+<sub>Always learning. Always building.</sub>
