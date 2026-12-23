@@ -73,8 +73,8 @@ Conhecimentos:
 
 ## Projetos
 
-- **[MisterPay](https://misterpay.com.br)** - Plataforma de pagamentos e infraestrutura financeira.
-- **[SHARBU](https://github.com/ogvirtor/SHARBU)** - Projeto open source.
+- **[MisterPay](https://misterpay.com.br)** - Plataforma de pagamentos e infraestrutura financeira
+- **[SHARBU](https://github.com/ogvirtor/SHARBU)** - Projeto open source feita com a linguagem Jabu
 
 ---
 
