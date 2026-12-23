@@ -73,14 +73,8 @@ Conhecimentos:
 
 ## Projetos
 
-Projetos envolvendo:
-
-- APIs e serviços backend
-- Bots e automações
-- Sistemas de pagamento
-- Ferramentas próprias
-- Integrações e webhooks
-- Infraestrutura e servidores
+- **[MisterPay](https://misterpay.com.br)** - Plataforma de pagamentos e infraestrutura financeira.
+- **[SHARBU](https://github.com/ogvirtor/SHARBU)** - Projeto open source.
 
 ---
 
@@ -88,7 +82,7 @@ Projetos envolvendo:
 
 <p align="left">
 
-<a href="mailto:ogvirtuu@email.com">
+<a href="mailto:ogvirtuu3@email.com">
   <img src="https://skillicons.dev/icons?i=gmail" height="48" />
 </a>
 
@@ -96,7 +90,7 @@ Projetos envolvendo:
   <img src="https://skillicons.dev/icons?i=github" height="48" />
 </a>
 
-<a href="https://joaovictordev.vercel.app/">
+<a href="https://joaovictorap.vercel.app/">
   <img src="https://skillicons.dev/icons?i=vercel" height="48" />
 </a>
 
